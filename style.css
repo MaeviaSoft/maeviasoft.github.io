@@ -44,3 +44,8 @@ footer h2{font-size:22px}footer>p{margin:16px 0 0;color:#c9bfe6}
 @media(max-width:640px){.game{grid-template-columns:minmax(0,1fr)}.hero img{width:118%;max-width:none;margin-left:-9%}.hero{overflow:hidden}.shot{width:220px}}
 .beta{background:#ffd21f;color:#1a0c33;padding-block:clamp(24px,4vw,44px)}
 .beta p{font-size:19px;margin:0 0 14px}.beta .button{font-size:22px;padding:16px 30px}.beta .small{font-size:16px;margin:0}
+
+.beta ol{list-style:none;counter-reset:step;margin:24px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px 40px}
+.beta li{counter-increment:step;position:relative;padding-left:60px}
+.beta li::before{content:counter(step);position:absolute;left:0;top:0;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#1a0c33;color:#fff;font:400 20px Bungee,system-ui,sans-serif}
+.beta h2{font-size:22px;margin:0 0 8px;min-height:44px;display:flex;align-items:center}.beta li p{font-size:17px}.beta li .button{font-size:18px;padding:13px 22px}.beta .second{background:#1a0c33}
