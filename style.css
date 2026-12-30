@@ -49,3 +49,4 @@ footer h2{font-size:22px}footer>p{margin:16px 0 0;color:#c9bfe6}
 .beta li{counter-increment:step;position:relative;padding-left:60px}
 .beta li::before{content:counter(step);position:absolute;left:0;top:0;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#1a0c33;color:#fff;font:400 20px Bungee,system-ui,sans-serif}
 .beta h2{font-size:22px;margin:0 0 8px;min-height:44px;display:flex;align-items:center}.beta li p{font-size:17px}.beta li .button{font-size:18px;padding:13px 22px}.beta .second{background:#1a0c33}
+.beta .pair{display:flex;flex-wrap:wrap;gap:12px}
